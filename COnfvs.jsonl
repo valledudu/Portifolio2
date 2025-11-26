@@ -1,0 +1,8 @@
+{
+    "editor.bracketPainColorization.enable":true,
+    "editor.codeActionOnSave":[
+        "source.organizeImports",
+        "souce.fixAll",
+        "source.fixAll.estint"
+    ]
+}

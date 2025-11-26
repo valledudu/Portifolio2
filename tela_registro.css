@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+  }
+  
+ 
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: url('coffelog.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  
+  header{
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px; 
+    padding: 30px;
+    width: 600px; 
+    height: 500px; 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.144);
+    box-shadow: 0 8px 32px 0 rgba(61, 42, 42, 0.692);
+    color: #fff;
+  }
+  h2{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 20px;
+  }
+
+  h3{
+    text-align: center;
+    font-size: 20px;
+    padding-top: 10px;
+  }
+
+  .input-group {
+    position: relative;
+    margin-bottom: 20px;
+
+  }
+  
+  .input-group i {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #000000;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 10px 10px 10px 35px;
+    border: none;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.082);
+    color: #030303;
+    outline: none;
+  }
+  
+  /* Botão */
+  input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #000000;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  input[type="submit"]:hover {
+    background: #f87d0213;
+  }
+  
+  /* Link de registro */
+  a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #fff;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  .registroconta {
+    text-align: center;
+    margin-top: 10px;
+  }
+  
+  .registroconta a {
+    color: #000000; /* Cor do link */
+    text-decoration: none;
+  }
+  
+  .registroconta a:hover {
+    text-decoration: underline;
+    color: rgb(238, 143, 0);
+  }
+  
+  .input-group input::placeholder{
+    color: white;
+    opacity: 1;
+  }
+/* Estilo underline para inputs */
+.underline-input {
+    width: 100%;                       /* ocupa toda a largura disponível */
+    font-size: 16px;                   /* tamanho do texto */
+    padding: 10px 5px;                 /* espaço interno */
+    border: none;                      /* remove bordas padrão */
+    border-bottom: 2px solid white;    /* linha inferior */
+    background: transparent;           /* fundo transparente */
+    color: white;                      /* cor do texto digitado */
+    outline: none;                     /* remove contorno azul ao clicar */
+    border-radius: 10;                  /* sem curvas */
+  }
+  
+  /* Estilo do placeholder */
+  .underline-input::placeholder {
+    color: rgba(255, 255, 255, 0);   /* placeholder branco suave */
+  }
+  
+  /* Efeito ao focar no input */
+  .underline-input:focus {
+    border-bottom: 2px solid #f58f09;  /* muda cor da linha ao focar */
+  }
+  
+  .checkbox-group {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    margin-top: -7px;
+  }
+  
+  .checkbox-group input {
+    margin-right: 5px;
+  }
+  
+  .linha-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    font-size: 6px;
+  }
